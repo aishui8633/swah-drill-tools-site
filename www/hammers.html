@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>冲击器系列 — SWAH 金刚系列钻具</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo/mark-s.svg">
+<link rel="stylesheet" href="css/style.css?v=20261129x">
+</head>
+<body data-page="hammers">
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true"><path d="M52,38 C34,26 14,34 14,52 C14,70 30,78 40,70 C48,63 44,52 36,54 C30,56 30,62 35,63" fill="none" stroke="#F5F7FA" stroke-width="10" stroke-linecap="round"/><path d="M68,38 C86,26 106,34 106,52 C106,70 90,78 80,70 C72,63 76,52 84,54 C90,56 90,62 85,63" fill="none" stroke="#F5F7FA" stroke-width="10" stroke-linecap="round"/><path d="M60,34 L74,42 L76,58 L68,84 L60,94 L52,84 L44,58 L46,42 Z" fill="#F5F7FA"/><path d="M44,50 L30,54 L44,60 Z" fill="#F5F7FA"/><path d="M76,50 L90,54 L76,60 Z" fill="#F5F7FA"/><circle cx="53" cy="56" r="3" fill="#FF6B2C"/><circle cx="67" cy="56" r="3" fill="#FF6B2C"/><path d="M56,80 L64,80 L60,86 Z" fill="#FF6B2C"/></svg>
+      <span class="brand-name"><b class="brand-word">SWAH</b><span class="brand-sub" data-i18n="brand.sub">金刚系列钻具</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" data-i18n="nav.home">首页</a>
+      <a href="hammers.html" data-i18n="nav.products">冲击器系列</a>
+      <a href="bits.html" data-i18n="nav.bits">钻头系列</a>
+      <a href="structure.html" data-i18n="nav.structure">结构图</a>
+      <a href="compare.html" data-i18n="nav.compare">参数对比</a>
+      <a href="index.html#about" data-i18n="nav.about">关于我们</a>
+      <a href="index.html#contact" data-i18n="nav.contact">联系我们</a>
+    </nav>
+    <button class="lang-toggle" id="langToggle">中文</button>
+    <button class="nav-burger" id="navBurger" aria-label="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="search-strip">
+    <div class="wrap">
+      <div class="search-box">
+        <input id="searchInput" type="search" autocomplete="off" placeholder="搜索型号 / 系列 / 钎柄 / 螺纹 / 孔径 / 风压…" aria-label="search">
+        <span class="search-count" id="searchCount"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="series"><div class="wrap"><div class="series-grid" id="seriesGrid"></div></div></section>
+  <section class="section section-alt" id="products">
+    <div class="wrap">
+      <div class="section-head"><h2 data-i18n="products.title">冲击器系列</h2><p data-i18n="products.sub">全部型号，完整参数。点击卡片查看详细数据表。</p></div>
+      <div class="filters" id="filters"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="pager" id="prodPager"></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand"><b>SWAH</b> · <span data-i18n="brand.sub">金刚系列钻具</span></span>
+    <span class="footer-copy">© 2026 SWAH</span>
+  </div>
+</footer>
+<div class="modal" id="modal" hidden>
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="js/data.js?v=20261129x"></script>
+<script src="js/bits.js?v=20261129x"></script>
+<script src="js/app.js?v=20261129x"></script>
+</body>
+</html>
