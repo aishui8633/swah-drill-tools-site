@@ -2,6 +2,9 @@
 
 静态站（nginx），端口 8692。
 
+公网镜像（GitHub Pages，push main 自动部署）: https://aishui8633.github.io/swah-drill-tools-site/
+仓库: https://github.com/aishui8633/swah-drill-tools-site (public)
+
 ## 内容
 - 首页：hero 实物三图 + 四板块入口卡片
 - hammers.html：17 系列 79 型号，筛选/搜索/分页/参数弹窗；系列卡片点击直达
